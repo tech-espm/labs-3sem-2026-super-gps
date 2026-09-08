@@ -4,6 +4,13 @@ import Usuario = require("../models/usuario");
 
 class IndexRoute {
 	public static async index(req: app.Request, res: app.Response) {
+		res.render("van/mapa", {
+			layout: "layout-externo-sem-card",
+			titulo: "Mapa das Vans",
+		});
+	}
+
+	public static async inicio(req: app.Request, res: app.Response) {
 		let u = await Usuario.cookie(req);
 		if (!u)
 			res.redirect(app.root + "/login");
@@ -38,12 +45,12 @@ class IndexRoute {
 				if (mensagem)
 					res.render("index/login", { layout: "layout-externo", mensagem: mensagem, ssoRedir: appsettings.ssoRedir });
 				else
-					res.redirect(app.root + "/");
+					res.redirect(app.root + "/inicio");
 			} else {
 				res.render("index/login", { layout: "layout-externo", mensagem: null, ssoRedir: appsettings.ssoRedir });
 			}
 		} else {
-			res.redirect(app.root + "/");
+			res.redirect(app.root + "/inicio");
 		}
 	}
 
@@ -75,6 +82,13 @@ class IndexRoute {
 		if (u)
 			await Usuario.efetuarLogout(u, res);
 		res.redirect(app.root + "/");
+	}
+
+	public static async motorista(req: app.Request, res: app.Response) {
+		res.render("van/motorista", {
+			layout: "layout-externo",
+			titulo: "Login do Motorista",
+		});
 	}
 	
 }

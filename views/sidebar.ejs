@@ -1,6 +1,6 @@
 <ul class="navbar-nav bg-gradient-primary sidebar sidebar-dark accordion d-none d-md-flex  	" id="accordionSidebar">
 
-	<a href="<%- root %>/">
+	<a href="<%- root %>/inicio">
 		<li class="nav-item text-center p-3">
 			<img src="<%- staticRoot %>/img/logo.png" style="max-width: 100%;">
 		</li>
@@ -10,13 +10,13 @@
 
 	<!-- Para deixar sempre em destaque, basta adicionar a classe active -->
 	<!-- <li class="nav-item">
-		<a class="nav-link" href="<%- root %>/">
+		<a class="nav-link" href="<%- root %>/inicio">
 			<i class="fas fa-fw fa-tachometer-alt"></i>
 			<span>Dashboard</span>
 		</a>
 	</li> -->
 
-	<!-- <% if (usuario.admin) { %>
+	<% if (usuario.admin) { %>
 	<li class="nav-item">
 		<a class="nav-link collapsed" href="#" data-toggle="collapse" data-target="#collapseUsuarios" aria-expanded="true" aria-controls="collapseUsuarios">
 			<i class="fas fa-fw fa-users"></i>
@@ -28,20 +28,20 @@
 				<a class="collapse-item" href="<%- root %>/usuario/listar">Gerenciar</a>
 			</div>
 		</div>
-	</li> -->
+	</li>
 
 	<li class="nav-item">
-		<a class="nav-link " href="#" data-toggle="collapse" data-target="#collapseVans" aria-expanded="true"
+		<a class="nav-link collapsed" href="#" data-toggle="collapse" data-target="#collapseVans" aria-expanded="true"
 			aria-controls="collapseVans">
 			<i class="fas fa-fw fa-shuttle-van"></i>
 			<span>Vans</span>
 		</a>
-		<div id="collapseVans" class="collapse show" data-parent="#accordionSidebar">
+		<div id="collapseVans" class="collapse" data-parent="#accordionSidebar">
 			<div class="bg-white py-2 collapse-inner rounded">
 				<a class="collapse-item" href="<%- root %>/van/criar">Criar</a>
 				<a class="collapse-item" href="<%- root %>/van/listar">Gerenciar</a>
-				<a class="collapse-item" href="<%- root %>/van/motorista">Motorista</a>
-				<a class="collapse-item" href="<%- root %>/van/mapa">Mapa</a>
+				<a class="collapse-item" href="<%- root %>/motorista">Motorista</a>
+				<a class="collapse-item" href="<%- root %>/">Mapa</a>
 				<a class="collapse-item" href="<%- root %>/dashboard">Dashboard</a>
 			</div>
 		</div>
