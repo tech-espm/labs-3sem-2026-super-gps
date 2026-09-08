@@ -83,6 +83,7 @@ class Usuario {
 		return await app.sql.connect(async (sql) => {
 			const usuarios: Usuario[] = await sql.query("select id, email, nome, idperfil from usuario where email = ? and exclusao is null", [json.dados.email]);
 			let usuario: Usuario;
+			// teste comit
 
 			if (!usuarios || !usuarios.length || !(usuario = usuarios[0]))
 				return ["Usuário não está cadastrado. Por favor, entre em contato com o administrador do sistema.", null];
