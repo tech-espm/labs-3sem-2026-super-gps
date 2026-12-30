@@ -17,7 +17,7 @@ O projeto surgiu a partir de uma ideia que já existia no LAB da ESPM, mas que e
 ## Participantes
 
 - [Gustavo Santana](https://github.com/tec-guga)
-- [Rafael Nascimento](https://github.com/tec-Rafael)
+- [Rafael Nascimento](https://github.com/rafarofas)
 - [Pedro Veiga](https://github.com/pedro-veiga18)
 
 ## Objetivos do Projeto
